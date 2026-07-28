@@ -1,0 +1,27 @@
+[server]
+url = http://192.168.1.213:3334
+auth_token = f3450e16d5753a70cedd
+
+[moonraker]
+host = 127.0.0.1
+port = 7125
+
+[webcam Wyze]
+disable_video_streaming = false
+snapshot_url = http://192.168.1.200:5000/snapshot/printer-sub.jpg
+stream_url = http://192.168.1.200:8889/printer-sub/
+stream_mode = mjpeg_webrtc
+resolution = 640x480
+target_fps = 5
+
+[webcam Nozzle]
+disable_video_streaming = false
+snapshot_url = http://http://192.168.1.82/webcam/?action=snapshot
+stream_url = http://http://192.168.1.82/webcam/?action=stream
+is_nozzle_camera = true
+
+[logging]
+path = /home/pi/printer_data/logs/moonraker-obico.log
+
+[tunnel]
+
